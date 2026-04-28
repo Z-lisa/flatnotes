@@ -9,7 +9,7 @@ export default defineConfig({
   base: "",
   server: {
     // Note: The FLATNOTES_PATH_PREFIX environment variable is not supported by the dev server
-    port: 8080,
+    port: 5173,
     proxy: {
       "/api/": {
         target: devApiUrl,
